@@ -1,2 +1,0 @@
-# Slokkie
-Drinkgameslokkie
